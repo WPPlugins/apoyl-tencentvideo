@@ -1,0 +1,6 @@
+{
+  "require": {
+    "php": "^7.0",
+    "tencentcloud/vod": "^3.0"
+  }
+}

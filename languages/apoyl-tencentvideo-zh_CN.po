@@ -1,0 +1,144 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"X-Generator: Poedit 2.4.2\n"
+
+msgid "settings"
+msgstr "[凹凸曼]腾讯云云点播VOD"
+
+msgid "apoyl-tencentvideo"
+msgstr "[凹凸曼]腾讯云云点播VOD"
+
+msgid "settingsname"
+msgstr "设置"
+
+msgid "settings_desc"
+msgstr "实现视频上传到腾讯云云点播，实现文章能播放视频，大量节约服务器带宽流量，<a href=\"https://cloud.tencent.com/act/cps/redirect?redirect=10075&cps_key=0c3e55bda1e38a611de785d0cb6a8972\" target=\"_blank\">点击申请腾讯云云点播</a><br><strong>官方平台：<a href=\"http://www.girltm.com/\" target=\"_blank\">凹凸曼插件</a>，开发者QQ：3201361925</strong>"
+
+msgid "updatesuccess"
+msgstr "更新成功"
+
+msgid "open"
+msgstr "开启同步腾讯云存储"
+
+msgid "open_desc"
+msgstr "可选择关闭或者开启腾讯云存储"
+
+msgid "nav_syn"
+msgstr "手动同步"
+
+msgid "accessid"
+msgstr "腾讯云AccessKey ID"
+
+msgid "accessid_desc"
+msgstr "<a href=\"https://cloud.tencent.com/act/cps/redirect?redirect=10075&cps_key=0c3e55bda1e38a611de785d0cb6a8972\" target=\"_blank\">腾讯云云点播</a>控制台，右上角选中您的昵称-》AccessKey管理，获取AccessKey ID"
+
+msgid "secretkey"
+msgstr "腾讯云AccessKey Secret"
+
+msgid "secretkey_desc"
+msgstr "<a href=\"https://cloud.tencent.com/act/cps/redirect?redirect=10075&cps_key=0c3e55bda1e38a611de785d0cb6a8972\" target=\"_blank\">腾讯云云点播</a>控制台，右上角选中您的昵称-》AccessKey管理，获取AccessKey Secret"
+
+msgid "region"
+msgstr "所属地域"
+
+msgid "region_desc"
+msgstr "腾讯云云点播-》存储管理-》区域"
+
+msgid "synsubmit"
+msgstr "开始同步"
+
+msgid "synsuccess"
+msgstr "同步成功"
+
+msgid "syn_desc"
+msgstr "请设置好存储桶名称，腾讯云AccessKey ID，腾讯云AccessKey Secret等设置项参数，点击开始同步，等待同步完成即可"
+
+msgid "next_desc"
+msgstr "正在同步视频"
+
+msgid "error_open"
+msgstr "亲，没有开启同步腾讯云云点播"
+
+msgid "error_accessid"
+msgstr "亲，腾讯云AccessKey ID没有设置"
+
+msgid "error_secretkey"
+msgstr "亲，腾讯云AccessKey Secret没有设置"
+
+msgid "error_region"
+msgstr "亲，所属地域没有设置"
+
+msgid "error_bucket"
+msgstr "亲，存储桶名称没有设置"
+
+msgid "history"
+msgstr "返回设置"
+
+msgid "cn-beijing"
+msgstr "华北2（北京）"
+
+msgid "cn-shanghai"
+msgstr "华东2（上海）"
+
+msgid "cn-shenzhen"
+msgstr "华南1（深圳）"
+
+msgid "cn-hongkong"
+msgstr "中国（香港）"
+
+msgid "us-west-1"
+msgstr "美国（硅谷）"
+
+msgid "ap-northeast-1"
+msgstr "日本（东京）"
+
+msgid "ap-southeast-1"
+msgstr "新加坡"
+
+msgid "ap-southeast-5"
+msgstr "印度尼西亚（雅加达）"
+
+msgid "eu-central-1"
+msgstr "德国（法兰克福）"
+
+msgid "openauto"
+msgstr "媒体库实时上传"
+
+msgid "openauto_desc"
+msgstr "上传媒体库自动同步到腾讯云云点播，无需人工干预"
+
+msgid "width"
+msgstr "视频宽度"
+
+msgid "width_desc"
+msgstr "视频宽度，默认为100%"
+
+msgid "height"
+msgstr "视频高度"
+
+msgid "height_desc"
+msgstr "视频高度，默认为360"
+
+msgid "calldev_desc"
+msgstr "此功能需要付费版才能自动生效，点击购买：<a href=\"http://www.girltm.com/\" target=\"_blank\">凹凸曼插件</a> 或 开发者QQ:3201361925"
+
+msgid "openmd5"
+msgstr "开启加密"
+
+msgid "openmd5_desc"
+msgstr "让视频加密，让别人盗用成本大量增加"
+
+msgid "opensign"
+msgstr "Key防盗链密钥"
+
+msgid "opensign_desc"
+msgstr "开启 Key 防盗链时填写的密钥，防止别人盗用你的视频链接，嵌入到他的网站"
